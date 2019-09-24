@@ -1,0 +1,1 @@
+[README](https://github.com/luizgrp/SectionedRecyclerViewAdapter/blob/master/README.md)
